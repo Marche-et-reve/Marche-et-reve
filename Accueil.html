@@ -104,28 +104,31 @@
         </div>
         
         <!-- compteur de visite -->
-
 <div class="compteur-visites">
     <span id="nombre-visites">...</span>
 </div>
 
+<script>
+var t = setInterval(function() {
+
+    if (window.goatcounter && window.goatcounter.visit_count) {
+
+        clearInterval(t);
+
+        window.goatcounter.visit_count({
+            append: '#nombre-visites',
+            type: 'html',
+            path: 'TOTAL',
+            no_branding: true
+        });
+    }
+
+}, 100);
+</script>
+
 <script data-goatcounter="https://marcheetreve.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 
-<script>
-window.addEventListener("load", function() {
-
-    if (window.goatcounter) {
-
-        window.goatcounter.visit_count({
-            append: "#nombre-visites",
-            type: "html"
-        });
-
-    }
-
-});
-</script>
         
 <!--- Bas de page mise à jour --->
 
