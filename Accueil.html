@@ -102,8 +102,31 @@
                 </div>
             </div> 
         </div>
+        
+        <!-- compteur de visite -->
+        
+<div class="compteur-visites">
+    Nombre de visiteurs :
+    <span id="nombre-visites">Chargement...</span>
+</div>
 
-        <!-- Colonne de droite : Sidebar / Captures d'écran et jeux -->
+<script>
+const t = setInterval(function() {
+    if (window.goatcounter && window.goatcounter.visit_count) {
+        clearInterval(t);
+
+        window.goatcounter.visit_count({
+            append: '#nombre-visites',
+            type: 'html'
+        });
+    }
+}, 100);
+</script>
+
+<script data-goatcounter="https://marcheetreve.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+        
+<!--- Bas de page mise à jour --->
 
 <footer class="footer">
     En cours de chargement...
