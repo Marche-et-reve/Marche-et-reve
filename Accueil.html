@@ -106,25 +106,29 @@
         <!-- compteur de visite -->
         
 <div class="compteur-visites">
-    Nombre de visiteurs :
+    Nombre de visites :
     <span id="nombre-visites">Chargement...</span>
 </div>
 
-<script>
-const t = setInterval(function() {
-    if (window.goatcounter && window.goatcounter.visit_count) {
-        clearInterval(t);
-
-        window.goatcounter.visit_count({
-            append: '#nombre-visites',
-            type: 'html'
-        });
-    }
-}, 100);
-</script>
-
 <script data-goatcounter="https://marcheetreve.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+
+<script>
+const attendreCompteur = setInterval(function() {
+
+    if (window.goatcounter && window.goatcounter.visit_count) {
+
+        clearInterval(attendreCompteur);
+
+        window.goatcounter.visit_count({
+            append: "#nombre-visites",
+            type: "html",
+            path: "TOTAL"
+        });
+    }
+
+}, 100);
+</script>
         
 <!--- Bas de page mise à jour --->
 
