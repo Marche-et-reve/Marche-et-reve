@@ -36,10 +36,13 @@ title {
     padding-left: 20px;
 }
 
-
 .description {
     font-weight: bold;
     margin: 10px 0;
+}
+
+#grad1 {
+	height: 100px;
 }
 
 img {
