@@ -31,6 +31,15 @@ li a {
     padding: 10px;
 }
 
+.masque-compteur {
+    position: absolute;
+    width: 180px;
+    height: 35px;
+    background-color: white;
+    z-index: 9999;
+    margin-top: -35px;
+}
+
 .topnav {
   overflow: hidden;
   background-color: darkblue;
