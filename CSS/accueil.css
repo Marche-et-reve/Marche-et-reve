@@ -23,6 +23,14 @@ li a {
   font: 1rem "Arial", sans-serif;
 }
 
+.compteur-visites {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #1BA3EC;
+    padding: 10px;
+}
+
 .topnav {
   overflow: hidden;
   background-color: darkblue;
