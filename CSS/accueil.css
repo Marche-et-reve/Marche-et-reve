@@ -34,10 +34,11 @@ li a {
 .masque-compteur {
     position: absolute;
     width: 180px;
-    height: 35px;
-    background-color: white;
+    height: 30px;
+    background-color: #70E691;
     z-index: 9999;
     margin-top: -35px;
+	margin-left: 650px;
 }
 
 .topnav {
