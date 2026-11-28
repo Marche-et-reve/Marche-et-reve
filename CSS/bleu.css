@@ -65,7 +65,7 @@ img {
     box-sizing: border-box;
 }
 
-.logo {
+.logo img{
         position: absolute;
         width: 85px;
         height: 90px;
