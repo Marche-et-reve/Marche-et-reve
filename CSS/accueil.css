@@ -37,8 +37,8 @@ li a {
     height: 30px;
     background-color: #70E691;
     z-index: 9999;
-    margin-top: 20px;
-	margin-left: 830px;
+    margin-top: 0px;
+	margin-left: 700px;
 }
 
 .masque-compteur2 {
@@ -47,8 +47,8 @@ li a {
     height: 30px;
     background-color: #70E691;
     z-index: 9999;
-    margin-top: -40px;
-    margin-left: 830px;
+    margin-top: -80px;
+    margin-left: 700px;
 }
 
 .masque-compteur3 {
