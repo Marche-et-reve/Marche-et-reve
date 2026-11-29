@@ -101,14 +101,14 @@ li a {
 .masque-compteur3 {
     position: absolute;
     width: 160px;
-    height: 20px;
+    height: 40px;
     background-color: #70E691;
 	color: black;
 	font-size: 14px;
 	font-family: "Arial";
     z-index: 9999;
     margin-top: -50px;
-    margin-left: 670px;
+    margin-left: 600px;
 }
 
 .masque-compteur4 {
