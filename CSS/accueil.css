@@ -89,7 +89,7 @@ li a {
     position: absolute;
     top: 0;
     left: 0;
-    width: 3000px;
+    width: 250px;
     height: 90px;
     z-index: 2;
     pointer-events: none;
