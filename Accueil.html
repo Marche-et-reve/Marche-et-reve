@@ -49,20 +49,27 @@
         </div>
         
         <!-- compteur de visite -->
+<!-- Compteur de visites -->
 
 <div class="conteneur-compteur">
 
     <div class="compteur-visites">
         <span id="nombre-visites">...</span>
+    </div>
+
+    <div class="masque-compteur">
+        <div class="masque-haut"></div>
+        <div class="masque-bas"></div>
+        <div class="masque-gauche"></div>
+        <div class="masque-droite"></div>
+    </div>
+
 </div>
 
 <script>
 var t = setInterval(function() {
-
     if (window.goatcounter && window.goatcounter.visit_count) {
-
         clearInterval(t);
-
         window.goatcounter.visit_count({
             append: '#nombre-visites',
             type: 'html',
@@ -70,18 +77,11 @@ var t = setInterval(function() {
             no_branding: true
         });
     }
-
 }, 100);
 </script>
 
 <script data-goatcounter="https://marcheetreve.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
-
-        <!--- Cache-compte --->
-
-    <div class="masque-compteur"></div>
-
-</div>
         
 <!--- Bas de page mise à jour --->
 
