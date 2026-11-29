@@ -107,6 +107,7 @@ li a {
     height: 90px;
     z-index: 2;
     pointer-events: none;
+	border-radius: 5px;
 }
 
 /* Les quatre parties du masque */
