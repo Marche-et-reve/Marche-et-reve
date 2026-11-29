@@ -108,14 +108,14 @@ li a {
     top: 0;
     left: 0;
     width: 250px;
-    height: 35px;
+    height: 40px;
 }
 
 .masque-bas {
     bottom: 0;
     left: 0;
     width: 250px;
-    height: 30px;
+    height: 20px;
 }
 
 .masque-gauche {
