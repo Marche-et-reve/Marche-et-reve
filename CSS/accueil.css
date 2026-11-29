@@ -123,9 +123,7 @@ li a {
     border: 30px solid #34A3C9;
     box-sizing: border-box;
     z-index: 9999;
-    margin-bottom: 100px;
-    margin-left: 600px;
-
+    
     clip-path: polygon(
         0 0,
         300px 0,
