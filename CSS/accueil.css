@@ -117,6 +117,7 @@ li a {
 .masque-droite {
     position: absolute;
     background-color: #3CB3D6;
+	border-radius: 5px;
 }
 
 .masque-haut {
