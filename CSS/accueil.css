@@ -101,8 +101,11 @@ li a {
 .masque-compteur3 {
     position: absolute;
     width: 80px;
-    height: 50px;
-    background-color: #70E691;
+    height: 80px;
+    background-color: #4F9AC2;
+	color: black;
+	font-size: 14px;
+	font-family: "Arial";
     z-index: 9999;
     margin-top: -50px;
     margin-left: 660px;
@@ -110,7 +113,7 @@ li a {
 
 .masque-compteur4 {
     position: absolute;
-    width: 200px;
+    width: 220px;
     height: 50px;
     background-color: #70E691;
     z-index: 9999;
