@@ -84,6 +84,23 @@ li a {
     font-weight: bold;
 }
 
+.etiquette-compteur {
+    position: absolute;
+    top: -25px;
+    left: 100px;
+    z-index: 3;
+
+    background-color: #3CB3D6;
+    color: black;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+
+    padding: 3px 8px;
+    border-radius: 5px;
+}
+
 /* Masque général */
 .masque-compteur {
     position: absolute;
@@ -101,7 +118,7 @@ li a {
 .masque-gauche,
 .masque-droite {
     position: absolute;
-    background-color: blue;
+    background-color: #3CB3D6;
 }
 
 .masque-haut {
