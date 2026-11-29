@@ -69,36 +69,67 @@ li a {
 	border: none;
 }
 
+/* Conteneur général */
 .conteneur-compteur {
     position: relative;
     display: inline-block;
 }
 
+/* Nombre de visites */
 .compteur-visites {
+    position: relative;
     z-index: 1;
     font-size: 22px;
     color: #2E9EDB;
     font-weight: bold;
 }
 
+/* Masque général */
 .masque-compteur {
     position: absolute;
-    top: -20px;		/* -20px : remonte le masque de 20px */
-    left: 0;		/* 20px : déplace le masque vers la droite de 20px */
-    width: 300px;
+    top: -20px;
+    left: 0;
+    width: 400px;
     height: 90px;
-    background-color: #1BA3EC;
     z-index: 2;
     pointer-events: none;
+}
 
-    clip-path: polygon(
-	    0 0,       /* Point 1 : haut gauche */
-	    400px 0,   /* Point 2 : haut droite */
-	    400px 90px,/* Point 3 : bas droite */
-	    100px 90px,/* Point 4 */
-	    100px 30px,/* Point 5 */
-	    0 30px     /* Point 6 */
-    );
+/* Les quatre parties du masque */
+.masque-haut,
+.masque-bas,
+.masque-gauche,
+.masque-droite {
+    position: absolute;
+    background-color: #70E691;
+}
+
+.masque-haut {
+    top: 0;
+    left: 0;
+    width: 400px;
+    height: 20px;
+}
+
+.masque-bas {
+    bottom: 0;
+    left: 0;
+    width: 400px;
+    height: 20px;
+}
+
+.masque-gauche {
+    top: 20px;
+    left: 0;
+    width: 100px;
+    height: 50px;
+}
+
+.masque-droite {
+    top: 20px;
+    left: 200px;
+    width: 200px;
+    height: 50px;
 }
 
 .topnav {
