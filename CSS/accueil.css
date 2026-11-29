@@ -91,7 +91,7 @@ li a {
     background-color: #70E691;
     z-index: 9999;
     margin-top: 0px;
-	margin-left: 750px;
+	margin-left: 600px;
 }
 
 .masque-compteur2 {
@@ -101,7 +101,7 @@ li a {
     background-color: #70E691;
     z-index: 9999;
     margin-top: -80px;
-    margin-left: 750px;
+    margin-left: 600px;
 }
 
 .masque-compteur3 {
@@ -110,8 +110,8 @@ li a {
     height: 50px;
     background-color: #70E691;
     z-index: 9999;
-    margin-top: -10px;
-    margin-left: 830px;
+    margin-top: -40px;
+    margin-left: 600px;
 }
 
 .masque-compteur4 {
@@ -120,8 +120,8 @@ li a {
     height: 50px;
     background-color: #70E691;
     z-index: 9999;
-    margin-top: -10px;
-    margin-left: 1070px;
+    margin-top: -40px;
+    margin-left: 900px;
 }
 
 .topnav {
