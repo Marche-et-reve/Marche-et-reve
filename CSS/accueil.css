@@ -108,7 +108,7 @@ li a {
     top: 0;
     left: 0;
     width: 250px;
-    height: 43px;
+    height: 45px;
 }
 
 .masque-bas {
@@ -127,8 +127,8 @@ li a {
 
 .masque-droite {
     top: 20px;
-    left: 140px;
-    width: 100px;
+    left: 130px;
+    width: 120px;
     height: 50px;
 }
 
