@@ -125,9 +125,11 @@ li a {
     position: absolute;
     width: 520px;
     height: 110px;
-    background-color: #70E691;
+    background-color: transparent;
+    border: 3px solid #70E691;
+    box-sizing: border-box;
     z-index: 9999;
-    margin-top: -80px;
+    margin-top: -60px;
     margin-left: 600px;
 
     clip-path: polygon(
