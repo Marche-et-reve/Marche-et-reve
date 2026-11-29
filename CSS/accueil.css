@@ -23,58 +23,58 @@ li a {
   font: 1rem "Arial", sans-serif;
 }
 
-    #grad1 {
-        height: 100px;
-        width: auto;
-        background-color: red; /* For browsers that do not support gradients */
-        background-image: linear-gradient(135deg, red,orange,yellow,green,blue,indigo,violet);
-        position: relative;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: white;
-        text-shadow: 2px 2px 3px black,
-                     0 0 25px blue,
-                     0 0 15px darkred;
-        font-size: 40px;
-        font-weight: bold;
-        font-family: "Arial";
-    }
+#grad1 {
+	height: 100px;
+	width: auto;
+	background-color: red; /* For browsers that do not support gradients */
+	background-image: linear-gradient(135deg, red,orange,yellow,green,blue,indigo,violet);
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white;
+	text-shadow: 2px 2px 3px black,
+				 0 0 25px blue,
+				 0 0 15px darkred;
+	font-size: 40px;
+	font-weight: bold;
+	font-family: "Arial";
+}
 
-            
-    .logo {
-        position: absolute;
-        transform: translateY(-50%);
-        width: 85px;
-        height: 90px;
-        left: 20px;
-        top: 50%;
-        border: 3px solid #1BA3EC;
-        border-radius: 5px;
-        object-fit: contain;
-    }
-        
-    .conteneur-carte {
-        text-align: center;
-        width: 100%;
-        max-width: 1400px;
-        height: 700px;
-        margin: 20px auto;
-        border-radius: 10px;
-        overflow: hidden;
-    }
+		
+.logo {
+	position: absolute;
+	transform: translateY(-50%);
+	width: 85px;
+	height: 90px;
+	left: 20px;
+	top: 50%;
+	border: 3px solid #1BA3EC;
+	border-radius: 5px;
+	object-fit: contain;
+}
+	
+.conteneur-carte {
+	text-align: center;
+	width: 100%;
+	max-width: 1400px;
+	height: 700px;
+	margin: 20px auto;
+	border-radius: 10px;
+	overflow: hidden;
+}
 
-    .conteneur-carte iframe {
-        width: 100%;
-        height: 100%;
-        border: none;
-    }
+.conteneur-carte iframe {
+	width: 100%;
+	height: 100%;
+	border: none;
+}
 
-    @media (max-width: 768px) {
-        .conteneur-carte {
-            height: 500px;
-        }
-    }
+@media (max-width: 768px) {
+	.conteneur-carte {
+		height: 500px;
+	}
+}
 
 .compteur-visites {
     text-align: center;
@@ -92,6 +92,7 @@ li a {
     z-index: 9999;
     margin-top: 0px;
 	margin-left: 600px;
+	margin-right: 600px;
 }
 
 .masque-compteur2 {
@@ -102,6 +103,7 @@ li a {
     z-index: 9999;
     margin-top: -80px;
     margin-left: 600px;
+	margin-right: 600px;
 }
 
 .masque-compteur3 {
