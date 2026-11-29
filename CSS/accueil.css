@@ -101,7 +101,7 @@ li a {
 .masque-gauche,/*bloc à gauche*/
 .masque-droite /*bloc à droite*/{
     position: absolute;
-    background-color: transparent;
+    background-color: blue;
 }
 
 .masque-haut {
