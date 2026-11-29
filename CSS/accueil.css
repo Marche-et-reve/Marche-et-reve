@@ -126,10 +126,10 @@ li a {
     width: 520px;
     height: 110px;
     background-color: transparent;
-    border: 3px solid #34A3C9;
+    border: 30px solid #34A3C9;
     box-sizing: border-box;
     z-index: 9999;
-    margin-top: -20px;
+    margin-top: 200px;
     margin-left: 600px;
 
     clip-path: polygon(
