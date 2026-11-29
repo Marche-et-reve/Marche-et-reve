@@ -40,7 +40,6 @@ li a {
 	font-weight: bold;
 	font-family: "Arial";
 }
-
 		
 .logo {
 	position: absolute;
@@ -84,8 +83,8 @@ li a {
 
 .masque-compteur {
     position: absolute;
-    top: 0;
-    left: 0;
+    top: -20px;		/* -20px : remonte le masque de 20px */
+    left: 0;		/* 20px : déplace le masque vers la droite de 20px */
     width: 300px;
     height: 90px;
     background-color: #1BA3EC;
@@ -93,12 +92,12 @@ li a {
     pointer-events: none;
 
     clip-path: polygon(
-        0 0,
-        400px 0,
-        400px 90px,
-        100px 90px,
-        100px 30px,
-        0 30px
+	    0 0,       /* Point 1 : haut gauche */
+	    400px 0,   /* Point 2 : haut droite */
+	    400px 90px,/* Point 3 : bas droite */
+	    100px 90px,/* Point 4 */
+	    100px 30px,/* Point 5 */
+	    0 30px     /* Point 6 */
     );
 }
 
