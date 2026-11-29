@@ -123,8 +123,8 @@ li a {
 
 .masque-compteur {
     position: absolute;
-    width: 520px;
-    height: 110px;
+    width: 300px;
+    height: 90px;
     background-color: transparent;
     border: 30px solid #34A3C9;
     box-sizing: border-box;
