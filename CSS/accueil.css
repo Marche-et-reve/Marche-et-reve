@@ -94,11 +94,11 @@ li a {
     pointer-events: none;
 	
     clip-path: polygon(
-        90px 300px,
-        90px 450px,
-        120px 450px,
-        120px 300px,
-        120px 30px,
+        0 0,
+        400px 0,
+        400px 90px,
+        100px 90px,
+        100px 30px,
         0 30px
     );
 }
