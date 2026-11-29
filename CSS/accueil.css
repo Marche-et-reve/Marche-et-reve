@@ -70,13 +70,7 @@ li a {
 	border: none;
 }
 
-.compteur-visites {
-    text-align: center;
-    font-size: 22px;
-    font-weight: bold;
-    color: #1BA3EC;
-    padding: 10px;
-}
+
 
 .masque-compteur1 {
     position: absolute;
