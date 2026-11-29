@@ -86,8 +86,8 @@ li a {
 
 .etiquette-compteur {
     position: absolute;
-    top: -4px;
-    left: 20px;
+    top: -5px;
+    left: 80px;
     z-index: 3;
 	background-color: #318ED6;
     color: black;
