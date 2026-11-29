@@ -121,6 +121,24 @@ li a {
     margin-left: 800px;
 }
 
+.forme {
+	position: absolute;
+    width: 300px;
+    height: 100px;
+    background-color: transparent;
+	color: black;
+	font-size: 14px;
+	font-family: "Arial";
+    z-index: 9999;
+    margin-top: -50px;
+    margin-left: 800px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 30px solid #1BA3EC;
+	border-radius: 10px;
+}
+
 .topnav {
   overflow: hidden;
   background-color: darkblue;
