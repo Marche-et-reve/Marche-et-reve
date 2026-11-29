@@ -70,6 +70,14 @@ li a {
 	border: none;
 }
 
+.compteur-visites {
+    position: relative;
+    z-index: 1;
+    font-size: 22px;
+    color: #1BA3EC;
+    font-weight: bold;
+}
+
 .masque-compteur1 {
     position: absolute;
     width: 300px;
