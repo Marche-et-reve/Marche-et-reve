@@ -87,48 +87,48 @@ li a {
 /* Masque général */
 .masque-compteur {
     position: absolute;
-    top: 0;
+    top: -20px;
     left: 0;
-    width: 250px;
+    width: 400px;
     height: 90px;
     z-index: 2;
     pointer-events: none;
 }
 
-/* Les quatre parties du masque (quatre rectangles) */
-.masque-haut,/* au-dessus*/
-.masque-bas,/*en-dessous*/
-.masque-gauche,/*bloc à gauche*/
-.masque-droite /*bloc à droite*/{
+/* Les quatre parties du masque */
+.masque-haut,
+.masque-bas,
+.masque-gauche,
+.masque-droite {
     position: absolute;
-    background-color: blue;
+    background-color: #2191B0;
 }
-/*masque général*/
+
 .masque-haut {
-    top: 20px;
+    top: 0;
     left: 0;
-    width: 250px;
-    height: 30px;
+    width: 300px;
+    height: 20px;
 }
 
 .masque-bas {
     bottom: 0;
     left: 0;
-    width: 250px;
-    height: 60px;
+    width: 300px;
+    height: 20px;
 }
 
 .masque-gauche {
-    top: 0;
+    top: 20px;
     left: 0;
-    width: 110px;
+    width: 100px;
     height: 50px;
 }
 
 .masque-droite {
-    top: 0;
-    left: 130px;
-    width: 120px;
+    top: 20px;
+    left: 120px;
+    width: 180px;
     height: 50px;
 }
 
