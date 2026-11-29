@@ -86,8 +86,8 @@ li a {
 
 .etiquette-compteur {
     position: absolute;
-    top: -5px;
-    left: 5px;
+    top: -2px;
+    left: 20px;
     z-index: 3;
 	background-color: #318ED6;
     color: black;
@@ -141,8 +141,8 @@ li a {
 
 .masque-droite {
     top: 20px;
-    left: 130px;
-    width: 120px;
+    left: 135px;
+    width: 115px;
     height: 50px;
 }
 
