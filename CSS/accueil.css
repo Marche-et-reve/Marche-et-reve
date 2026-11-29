@@ -87,7 +87,7 @@ li a {
     position: absolute;
     top: 0;
     left: 0;
-    width: 200px;
+    width: 400px;
     height: 90px;
     background-color: #1BA3EC;
     z-index: 2;
@@ -101,49 +101,6 @@ li a {
         100px 30px,
         0 30px
     );
-}
-
-.masque-compteur1 {
-    position: absolute;
-    width: 300px;
-    height: 30px;
-    background-color: #70E691;
-    z-index: 9999;
-    margin-top: -25px;
-	margin-left: 600px;
-}
-
-.masque-compteur2 {
-    position: absolute;
-    width: 300px;
-    height: 30px;
-    background-color: #70E691;
-    z-index: 9999;
-    margin-top: -80px;
-    margin-left: 600px;
-}
-
-.masque-compteur3 {
-    position: absolute;
-    width: 130px;
-    height: 60px;
-    background-color: #70E691;
-	color: black;
-	font-size: 14px;
-	font-family: "Arial";
-    z-index: 9999;
-    margin-top: -50px;
-    margin-left: 600px;
-}
-
-.masque-compteur4 {
-    position: absolute;
-    width: 220px;
-    height: 50px;
-    background-color: #70E691;
-    z-index: 9999;
-    margin-top: -50px;
-    margin-left: 800px;
 }
 
 .topnav {
