@@ -86,17 +86,14 @@ li a {
 
 .etiquette-compteur {
     position: absolute;
-    top: -25px;
-    left: 100px;
+    top: -5px;
+    left: 5px;
     z-index: 3;
-
-    background-color: #3CB3D6;
+	background-color: #318ED6;
     color: black;
-
     font-family: Arial, sans-serif;
     font-size: 14px;
     font-weight: bold;
-
     padding: 3px 8px;
     border-radius: 5px;
 }
