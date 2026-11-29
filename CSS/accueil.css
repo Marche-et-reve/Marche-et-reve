@@ -85,9 +85,9 @@ li a {
 
 .masque-compteur {
     position: absolute;
-    top: -20px;
+    top: -60px
     left: 0;
-    width: 400px;
+    width: 300px;
     height: 90px;
     background-color: #1BA3EC;
     z-index: 2;
