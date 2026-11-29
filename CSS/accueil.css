@@ -120,6 +120,7 @@ li a {
     background-color: transparent;
     border: 30px solid #34A3C9;
     box-sizing: border-box;
+	z-index: 9999;
     
     clip-path: polygon(
         0 0,
