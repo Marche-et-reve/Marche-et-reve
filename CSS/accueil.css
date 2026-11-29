@@ -100,7 +100,7 @@ li a {
 
 .masque-compteur3 {
     position: absolute;
-    width: 90px;
+    width: 120px;
     height: 50px;
     background-color: #70E691;
     z-index: 9999;
@@ -115,7 +115,7 @@ li a {
     background-color: #70E691;
     z-index: 9999;
     margin-top: -50px;
-    margin-left: 750px;
+    margin-left: 770px;
 }
 
 .topnav {
