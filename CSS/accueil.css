@@ -95,13 +95,13 @@ li a {
     pointer-events: none;
 }
 
-/* Les quatre parties du masque */
-.masque-haut,
-.masque-bas,
-.masque-gauche,
-.masque-droite {
+/* Les quatre parties du masque (quatre rectangles) */
+.masque-haut,/* au-dessus*/
+.masque-bas,/*en-dessous*/
+.masque-gauche,/*bloc à gauche*/
+.masque-droite /*bloc à droite*/{
     position: absolute;
-    background-color: #70E691;
+    background-color: transparent;
 }
 
 .masque-haut {
