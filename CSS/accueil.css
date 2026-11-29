@@ -90,7 +90,7 @@ li a {
     width: 200px;
     height: 90px;
     background-color: #1BA3EC;
-    z-index: 0;
+    z-index: 2;
     pointer-events: none;
 
     clip-path: polygon(
