@@ -85,20 +85,20 @@ li a {
 
 .masque-compteur {
     position: absolute;
-    top: 0;
+    top: 30;
     left: 0;
-    width: 400px;
+    width: 200px;
     height: 90px;
     background-color: #1BA3EC;
     z-index: 2;
     pointer-events: none;
-
+	
     clip-path: polygon(
-        0 0,
-        400px 0,
-        400px 90px,
-        100px 90px,
-        100px 30px,
+        90px 300px,
+        90px 450px,
+        120px 450px,
+        120px 300px,
+        120px 30px,
         0 30px
     );
 }
