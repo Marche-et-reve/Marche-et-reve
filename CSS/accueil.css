@@ -91,7 +91,7 @@ li a {
     z-index: 3;
 	background-color: #318ED6;
     color: black;
-    font-family: Arial, sans-serif;
+    font-family: "Arial";
     font-size: 14px;
     font-weight: bold;
     padding: 3px 8px;
