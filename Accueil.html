@@ -51,42 +51,30 @@
         <!-- compteur de visite -->
 <!-- Compteur de visites -->
 
-<div class="conteneur-compteur">
-
-    <div class="compteur-visites">
-        <span id="nombre-visites">...</span>
-    </div>
-
-    <!-- Étiquette indépendante -->
-    <div class="etiquette-compteur">
-        Nombre de visites
-    </div>
-    
-    <div class="masque-compteur">
-        <div class="masque-haut"></div>
-        <div class="masque-bas"></div>
-        <div class="masque-gauche"></div>
-        <div class="masque-droite"></div>
-    </div>
-
+        <div class="compteur-site">
+    <p>Visiteurs uniques : <span id="visiteurs">Chargement...</span></p>
+    <p>Nombre de visites : <span id="visites">Chargement...</span></p>
 </div>
 
 <script>
-var t = setInterval(function() {
-    if (window.goatcounter && window.goatcounter.visit_count) {
-        clearInterval(t);
-        window.goatcounter.visit_count({
-            append: '#nombre-visites',
-            type: 'html',
-            path: 'TOTAL',
-            no_branding: true
-        });
-    }
-}, 100);
-</script>
+fetch("https://compteur-visiteurs.nnoe-nguyen.workers.dev/count")
+.then(response => {
+    if (!response.ok) throw new Error("Erreur compteur");
+    return response.json();
+})
+.then(data => {
+    document.getElementById("visiteurs").textContent =
+        data.visiteurs.toLocaleString("fr-FR");
 
-<script data-goatcounter="https://marcheetreve.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+    document.getElementById("visites").textContent =
+        data.visites.toLocaleString("fr-FR");
+})
+.catch(error => {
+    console.error(error);
+    document.getElementById("visiteurs").textContent = "Indisponible";
+    document.getElementById("visites").textContent = "Indisponible";
+});
+</script>
         
 <!--- Bas de page mise à jour --->
 
