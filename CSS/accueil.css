@@ -101,7 +101,7 @@ li a {
 /* Masque général */
 .masque-compteur {
     position: absolute;
-    top: -20px;
+    top: 0px;
     left: 0;
     width: 250px;
     height: 70px;
@@ -135,21 +135,21 @@ li a {
     bottom: 0;
     left: 0;
     width: 250px;
-    height: 20px;
+    height: 30px;
 }
 
 .masque-gauche {
     top: 0;
     left: 0;
     width: 100px;
-    height: 30px;
+    height: 70px;
 }
 
 .masque-droite {
     top: 0;
     left: 140px;
     width: 110px;
-    height: 30px;
+    height: 70px;
 }
 
 .topnav {
