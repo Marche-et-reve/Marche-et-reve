@@ -104,9 +104,14 @@ li a {
     top: -20px;
     left: 0;
     width: 250px;
-    height: 90px;
+    height: 70px;
     z-index: 2;
     pointer-events: none;
+	border-radius: 5px;
+}
+
+.masque-haut,
+.masque-bas {
 	border-radius: 5px;
 }
 
@@ -117,11 +122,10 @@ li a {
 .masque-droite {
     position: absolute;
     background-color: #3CB3D6;
-	border-radius: 5px;
 }
 
 .masque-haut {
-    top: 0;
+    top: 20px;
     left: 0;
     width: 250px;
     height: 45px;
@@ -138,14 +142,14 @@ li a {
     top: 0;
     left: 0;
     width: 100px;
-    height: 70px;
+    height: 50px;
 }
 
 .masque-droite {
     top: 0;
     left: 140px;
     width: 110px;
-    height: 70px;
+    height: 50px;
 }
 
 .topnav {
