@@ -156,7 +156,7 @@ li a {
 .topnav, 
 .topnav a, 
 .topnav a:hover {
-	font: "Arial", sans-serif;
+	font-family: "Arial"; 
 }
 
 .topnav {
