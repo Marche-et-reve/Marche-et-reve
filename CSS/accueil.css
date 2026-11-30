@@ -152,6 +152,13 @@ li a {
     height: 45px;
 }
 
+/*Arial*/
+.topnav, 
+.topnav a, 
+.topnav a:hover {
+	font: "Arial", sans-serif;
+}
+
 .topnav {
   overflow: hidden;
   background-color: darkblue;
