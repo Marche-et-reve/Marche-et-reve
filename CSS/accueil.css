@@ -152,6 +152,56 @@ li a {
     height: 45px;
 }
 
+
+/* Pied de page de navigation */
+.navigation-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 15px 25px;
+    margin-top: 30px;
+
+    background-color: #56A4CC;
+    border-top: 2px solid darkblue;
+}
+
+/* Liens du pied de page */
+.navigation-footer a {
+    display: inline-block;
+
+    color: darkblue;
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+
+    margin: 0;
+    padding: 8px 12px;
+
+    transition: 0.3s;
+}
+
+/* Survol des liens */
+.navigation-footer a:hover {
+    color: white;
+    background-color: darkblue;
+    border-radius: 5px;
+}
+
+/* Téléphones et petits écrans */
+@media screen and (max-width: 600px) {
+    .navigation-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
 /*Arial*/
 .topnav, 
 .topnav a, 
