@@ -157,6 +157,13 @@ body {
 	background-color: #70E691;
 }
 
+/*Arial*/
+.topnav, 
+.topnav a, 
+.topnav a:hover {
+	font-family: "Arial"; 
+}
+
 .topnav {
   overflow: hidden;
   background-color: darkblue;
