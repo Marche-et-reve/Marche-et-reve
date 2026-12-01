@@ -157,6 +157,46 @@ body {
 	background-color: #70E691;
 }
 
+
+.navigation-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 25px;
+    margin-top: 30px;
+
+    background-color: #56A4CC;
+    border-top: 2px solid darkblue;
+}
+
+.navigation-footer a {
+    color: darkblue;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    padding: 8px 12px;
+}
+
+.navigation-footer a:hover {
+    color: white;
+    background-color: darkblue;
+    border-radius: 5px;
+}
+
+/* Adaptation aux petits écrans */
+@media screen and (max-width: 600px) {
+    .navigation-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
 /*Arial*/
 .topnav, 
 .topnav a, 
