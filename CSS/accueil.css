@@ -218,6 +218,12 @@ li a {
     }
 }
 
+/* Titre centré */
+.titre-site {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
 
 /*Arial*/
 .topnav, 
