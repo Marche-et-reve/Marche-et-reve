@@ -89,13 +89,13 @@ img {
     object-fit: contain;
 }
 
-* Groupe des deux images */
+/* Groupe des deux images */
 .groupe-logos {
     position: absolute;
     left: 20px;
     display: flex;
     align-items: center;
-    gap: 0px;
+    gap: 5px;
 	object-fit: contain;
 }
 
