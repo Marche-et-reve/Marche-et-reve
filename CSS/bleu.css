@@ -150,6 +150,13 @@ li, ol, ul, p {
 	background-color: #56A4CC;
 }
 
+/* Titre centré */
+.titre-site {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+
 #last-update {
     display: flex;
     justify-content: center;
