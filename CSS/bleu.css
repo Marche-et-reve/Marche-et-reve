@@ -91,7 +91,7 @@ img {
 
 /* Premier logo */
 .groupe-logos .logo {
-    width: 60px;
+    width: 70px;
     height: 90px;
     object-fit: contain;
     position: static;
@@ -99,7 +99,7 @@ img {
 
 /* Deuxième image */
 .groupe-logos .image-droite {
-    width: 180px;
+    width: 380px;
     height: auto;
     max-height: 90px;
     object-fit: contain;
