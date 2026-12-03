@@ -101,8 +101,6 @@ img {
 
 /* Deuxième image */
 .image-droite {
-    width: 60px;
-    height: 90px;
     object-fit: contain;
 }
 
